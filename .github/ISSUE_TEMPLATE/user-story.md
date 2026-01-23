@@ -4,9 +4,9 @@ about: This template is for creating user stories.
 title: ''
 labels: ''
 assignees: ''
+---
 
 ** 1. Need the ability to create a product in the catalog **
----
 **As a** user administrator
  **I need** the ability to create a product in the catalog
  **So that** new products can be added and made available to users
